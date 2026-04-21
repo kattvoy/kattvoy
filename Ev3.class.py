@@ -51,3 +51,5 @@ class Estudiantes:
             self.__promedio = nuevo_promedio
         print("Promedio actualizado")
     
+     def info(self):
+        return f"Nombre: {self.__nombre}, Edad: {self.__edad}, Carrera: {self.__carrera}, Promedio: {self.__promedio}, Semestre: {self.__semestre}"

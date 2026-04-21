@@ -6,7 +6,7 @@ class Estudiantes:
         self.__promedio = promedio
         self.__semestre = semestre
         
-     def get_nombre(self):
+    def get_nombre(self):
         return self.__nombre
 
     def get_edad(self):
@@ -21,7 +21,7 @@ class Estudiantes:
     def get_semestre(self):
         return self.__semestre
     
-      def set_nombre(self, nombre):
+    def set_nombre(self, nombre):
         self.__nombre = nombre
 
     def set_edad(self, edad):
@@ -51,12 +51,12 @@ class Estudiantes:
             self.__promedio = nuevo_promedio
         print("Promedio actualizado")
     
-     def info(self):
+    def info(self):
         return f"Nombre: {self.__nombre}, Edad: {self.__edad}, Carrera: {self.__carrera}, Promedio: {self.__promedio}, Semestre: {self.__semestre}"
     
     
     
-est1 = Estudiante("Valeria", 17, "Ingenieria", 8.5, 2)
+est1 = Estudiantes("Valeria", 17, "Ingenieria", 8.5, 2)
 
 print("Datos iniciales:")
 print(est1.info())

@@ -60,3 +60,10 @@ est1 = Estudiante("Valeria", 17, "Ingenieria", 8.5, 2)
 
 print("Datos iniciales:")
 print(est1.info())
+
+
+est1.subir_semestre()
+est1.mejorar_promedio(1.0)
+
+print("\nDespués de cambios:")
+print(est1.info())

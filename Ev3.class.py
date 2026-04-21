@@ -19,4 +19,23 @@ class Estudiantes:
         return self.__promedio
 
     def get_semestre(self):
-        return self.__semestre    
+        return self.__semestre
+    
+      def set_nombre(self, nombre):
+        self.__nombre = nombre
+
+    def set_edad(self, edad):
+        self.__edad = edad
+
+    def set_carrera(self, carrera):
+        self.__carrera = carrera
+
+    def set_promedio(self, promedio):
+        if 0 <= promedio <= 10:
+            self.__promedio = promedio
+        else:
+            print("Promedio inválido")
+
+    def set_semestre(self, semestre):
+        self.__semestre = semestre
+    

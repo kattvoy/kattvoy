@@ -42,3 +42,12 @@ class Estudiantes:
     def subir_semestre(self):
         self.__semestre += 1
         print("Semestre actualizado")
+        
+    def mejorar_promedio(self, puntos):
+        nuevo_promedio = self.__promedio + puntos
+        if nuevo_promedio > 10:
+            self.__promedio = 10
+        else:
+            self.__promedio = nuevo_promedio
+        print("Promedio actualizado")
+    

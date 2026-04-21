@@ -53,3 +53,10 @@ class Estudiantes:
     
      def info(self):
         return f"Nombre: {self.__nombre}, Edad: {self.__edad}, Carrera: {self.__carrera}, Promedio: {self.__promedio}, Semestre: {self.__semestre}"
+    
+    
+    
+est1 = Estudiante("Valeria", 17, "Ingenieria", 8.5, 2)
+
+print("Datos iniciales:")
+print(est1.info())

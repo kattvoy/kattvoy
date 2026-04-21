@@ -38,4 +38,7 @@ class Estudiantes:
 
     def set_semestre(self, semestre):
         self.__semestre = semestre
-    
+
+    def subir_semestre(self):
+        self.__semestre += 1
+        print("Semestre actualizado")
